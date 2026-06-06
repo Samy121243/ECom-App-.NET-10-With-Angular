@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="E_Com.API/E_Com.API.csproj" />
+    <Project Path="E_Com.Core/E_Com.Core.csproj" />
+    <Project Path="E_Com.infrastructure/E_Com.infrastructure.csproj" />
+  </Folder>
+</Solution>

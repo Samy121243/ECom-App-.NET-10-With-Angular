@@ -1,0 +1,21 @@
+﻿using E_Com.Core.Entities.Product;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace E_Com.infrastructure.Data.Config
+{
+    public class CategoryConfig : IEntityTypeConfiguration<Category>
+    {
+        public void Configure(EntityTypeBuilder<Category> builder)
+        {
+            builder.Property(x => x.Name).IsRequired().HasMaxLength(30);
+            builder.Property(x => x.Id).IsRequired();
+            builder.HasData(
+                new Category { Id=1,Name="Test",Description="TestDesc"}
+                );
+        }
+    }
+}
