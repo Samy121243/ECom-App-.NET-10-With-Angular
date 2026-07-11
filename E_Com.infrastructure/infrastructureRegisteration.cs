@@ -1,6 +1,8 @@
 ﻿using E_Com.Core.interfaces;
+using E_Com.Core.Services;
 using E_Com.infrastructure.Data;
 using E_Com.infrastructure.Repositry;
+using E_Com.infrastructure.Repositry.Service;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -24,6 +26,7 @@ namespace E_Com.infrastructure
             //services.AddScoped<IProductRepositry, ProductRepositry>();
             //services.AddScoped<IPhotoRepositry, PhotoRepositry>();
 
+            services.AddSingleton<IImageManagementService, ManagementService>();
             services.AddScoped<IUnitOfWork, UnitOfWork>();
             services.AddDbContext<AppDbContext>(op =>
             {
